@@ -42,14 +42,14 @@ jobs:
         tags: ${{ steps.meta.outputs.tags }}
         labels: ${{ steps.meta.outputs.labels }}
     - name: Start analysis for parser
-      uses: ForAllSecure/mcode-action@v1
+      uses: ForAllSecure/mcode-action@long-runs
       with:
         mayhem-token: ${{ secrets.MAYHEM_TOKEN }}
         args: --image ${{ steps.meta.outputs.tags }} --file ${{ env.parser_MAYHEMFILE
           }}
         sarif-output: sarif
     - name: Start analysis for lexer
-      uses: ForAllSecure/mcode-action@v1
+      uses: ForAllSecure/mcode-action@long-runs
       with:
         mayhem-token: ${{ secrets.MAYHEM_TOKEN }}
         args: --image ${{ steps.meta.outputs.tags }} --file $${{ env.lexer_MAYHEMFILE
