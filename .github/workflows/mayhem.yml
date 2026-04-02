@@ -51,5 +51,5 @@ jobs:
       uses: forallsecure/mcode-action@long-runs
       with:
         mayhem-token: ${{ secrets.MAYHEM_TOKEN }}
-        args: --image ${{ steps.meta.outputs.tags }} --file $${{ 
+        args: --image ${{ steps.meta.outputs.tags }} --file ${{ 
           env.lexer_MAYHEMFILE }}
