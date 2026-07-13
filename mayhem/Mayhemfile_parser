@@ -1,0 +1,5 @@
+project: apollo-rs
+target: parser
+
+cmds:
+  - cmd: /mayhem/parser

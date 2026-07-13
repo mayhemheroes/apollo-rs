@@ -1,0 +1,5 @@
+project: apollo-rs
+target: validate
+
+cmds:
+  - cmd: /mayhem/validate

@@ -1,0 +1,5 @@
+project: apollo-rs
+target: strings
+
+cmds:
+  - cmd: /mayhem/strings
